@@ -5,5 +5,5 @@ scipy
 pandas
 opencv-python-headless
 scikit-image
-torch==2.8.0+cpu
+torch==2.15.0+cpu
 streamlit>=1.50
