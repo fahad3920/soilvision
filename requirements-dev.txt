@@ -1,0 +1,4 @@
+# Extra tools for local work: 3D volume (volume.py) and tests
+-r requirements.txt
+open3d
+pytest
